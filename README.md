@@ -31,7 +31,7 @@
 
 ## Proje ve Ödev Takibi
 
-NTP ders projelerinizi ve haftalık teslimlerinizi [`proje-takip-merkezi`](https://github.com/IBMTAL-Academy/proje-takip-merkezi) üzerinden `ders: ntp` etiketiyle takip edebilirsiniz.
+NTP ders projelerinizi ve haftalık teslimlerinizi [`Proje-Takip-Merkezi`](https://github.com/IBMTAL-Academy/Proje-Takip-Merkezi) üzerinden `ders: ntp` etiketiyle takip edebilirsiniz.
 
 <br/>
 
